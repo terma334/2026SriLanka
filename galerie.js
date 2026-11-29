@@ -199,7 +199,7 @@ galerieErstellen("galerie13", "pictures/Tag13", 33, [
     "Axishirsch (Chital)",
     "Malabarhornvogel (Malabar Pied Hornbill)",
     "Zwergmungo (Common Dwarf Mongoose)",
-    "Malabarhornvogel (Malabar Pied Hornbill)",
+    "Bienenfresser (Bee-eater)",
     "Haubenschlangenadler (Crested Serpent Eagle)",
     "Haubenschlangenadler (Crested Serpent Eagle)",
     "Haubenhabicht (Crested Goshaw)",
